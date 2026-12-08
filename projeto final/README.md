@@ -2,6 +2,10 @@
 
 Portfólio de **Thiago Alexandre** com seis projetos da disciplina. É possível buscar por palavra-chave, escolher uma categoria, conferir a contagem de resultados e limpar os filtros. A busca ignora maiúsculas e acentos.
 
+## Vídeo de apresentação
+
+[Assistir ao vídeo no YouTube](https://youtu.be/ET0MF7BJ6Wg?si=mFzhqa-GYFQKfL7V)
+
 ## Duas versões, mesma regra de busca
 
 | Versão | Arquivo | Como funciona |
