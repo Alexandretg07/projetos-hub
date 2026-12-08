@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiago Alexandre · Portfólio de TI (HTML + CSS + JS)</title>
+<style>
+  :root { --roxo:#3d0a4a; --rosa:#c4008a; --papel:#faf7fb; --tinta:#2a2230; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0 auto; max-width:1140px; padding:1.5rem 1rem; background:var(--papel); color:var(--tinta); font-family:system-ui,"Segoe UI",Arial,sans-serif; }
+  h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; color:var(--roxo); }
+  header { border-bottom:3px solid var(--rosa); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { font-size:2rem; margin:0 0 .25rem; }
+  header p { margin:0; }
+  .nota { color:#6b6270; }
+  .filtros { display:grid; gap:.75rem; grid-template-columns:1fr; align-items:end; margin-bottom:1rem; }
+  @media (min-width:768px) { .filtros { grid-template-columns:3fr 2fr auto; } }
+  label { display:block; margin-bottom:.25rem; }
+  input, select, button { font:inherit; padding:.5rem .6rem; width:100%; border:1px solid #bda9c4; border-radius:.35rem; background:#fff; }
+  button { background:var(--roxo); color:#fff; border-color:var(--roxo); cursor:pointer; }
+  button:hover { background:var(--rosa); border-color:var(--rosa); }
+  :focus-visible { outline:3px solid var(--rosa); outline-offset:2px; }
+  #contagem { font-weight:600; }
+  .grid { display:grid; gap:1rem; }
+  @media (min-width:768px) { .grid { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+  @media (min-width:992px) { .grid { grid-template-columns:repeat(3, minmax(0, 1fr)); } }
+  .projeto { background:#fff; border:1px solid #e4d9e8; border-left:5px solid var(--rosa); border-radius:.4rem; padding:1rem; }
+  .projeto h3 { font-size:1.2rem; margin:.5rem 0; }
+  .categoria { background:var(--roxo); color:#fff; font-size:.8rem; padding:.15rem .55rem; border-radius:1rem; }
+  .mt { margin:.75rem 0 0; }
+  .projeto a { color:var(--roxo); }
+  .tag { display:inline-block; border:1px solid var(--roxo); color:var(--roxo); font-size:.8rem; padding:.1rem .5rem; border-radius:.3rem; margin-right:.3rem; }
+  .sobre { background:#fff; border:1px solid #e4d9e8; border-radius:.4rem; padding:1rem; margin-bottom:1.5rem; }
+  .sobre h2 { margin-top:0; }
+  .sobre a { color:var(--roxo); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Thiago Alexandre</h1>
+  <p>Estudante de Análise e Desenvolvimento de Sistemas · CEUB · Brasília, DF</p>
+  <p class="nota">Seis projetos da matéria de Desenvolvimento de Interface.</p>
+</header>
+
+  <section class="sobre" aria-label="Sobre e GitHub">
+    <h2 class="h5">Sobre</h2>
+    <p>Aluno de ADS no CEUB, em Brasília. Neste portfólio reúno exercícios de Desenvolvimento de Interface: HTML, JavaScript, frameworks CSS e IHC.</p>
+    <p class="mb-1"><strong>Contato:</strong>
+      <a href="mailto:alexandreth80@gmail.com">alexandreth80@gmail.com</a>
+      · <a href="https://www.linkedin.com/in/thiago-alexandre-429b8a402/" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+    <p class="mb-1"><strong>GitHub:</strong>
+      <a href="https://github.com/Alexandretg07" target="_blank" rel="noopener">github.com/Alexandretg07</a>
+      · Repositório
+      <a href="https://github.com/Alexandretg07/projetos-hub" target="_blank" rel="noopener">projetos-hub</a>
+    </p>
+    <p class="mb-0"><strong>Pastas do repositório:</strong>
+      <a href="https://github.com/Alexandretg07/projetos-hub/tree/main/01-html-css" target="_blank" rel="noopener">html</a> ·
+      <a href="https://github.com/Alexandretg07/projetos-hub/tree/main/02-javascript" target="_blank" rel="noopener">javascript</a> ·
+      <a href="https://github.com/Alexandretg07/projetos-hub/tree/main/04-frameworks-css" target="_blank" rel="noopener">Frameworks_CSS</a> ·
+      <a href="https://github.com/Alexandretg07/projetos-hub/tree/main/03-ihc" target="_blank" rel="noopener">ihc</a>
+    </p>
+  </section>
+
+<section class="filtros" aria-label="Filtros">
+  <div>
+    <label for="busca">Buscar projeto</label>
+    <input id="busca" type="search" placeholder="Título, tecnologia, descrição">
+  </div>
+  <div>
+    <label for="categoria">Categoria</label>
+    <select id="categoria">
+      <option>Todas</option>
+      <option>Web</option>
+      <option>JavaScript</option>
+      <option>IHC</option>
+    </select>
+  </div>
+  <button id="limpar" type="button">Limpar filtros</button>
+</section>
+
+<p id="contagem" aria-live="polite">6 projetos</p>
+
+<div id="lista" class="grid">
+  <article class="projeto" data-categoria="Web">
+    <span class="categoria">Web</span>
+    <h3>Gala Bola de Ouro 2026</h3>
+    <p>Página sobre a premiação, com menu fixo, destaques dos vencedores e tabela de prêmios.</p>
+    <span class="tag">HTML</span><span class="tag">CSS</span>
+    <p class="mt"><a href="https://github.com/Alexandretg07/projetos-hub/tree/main/01-html-css/bola-de-ouro" target="_blank" rel="noopener">Ver no GitHub</a></p>
+  </article>
+  <article class="projeto" data-categoria="Web">
+    <span class="categoria">Web</span>
+    <h3>Calculadora de Média</h3>
+    <p>Formulário com duas notas, validação dos campos e situação: Aprovado, Recuperação ou Reprovado.</p>
+    <span class="tag">HTML</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span>
+    <p class="mt"><a href="https://github.com/Alexandretg07/projetos-hub/tree/main/04-frameworks-css/calculadora-media" target="_blank" rel="noopener">Ver no GitHub</a></p>
+  </article>
+  <article class="projeto" data-categoria="JavaScript">
+    <span class="categoria">JavaScript</span>
+    <h3>Classificador de alunos</h3>
+    <p>Cadastra alunos com três notas, calcula a média e permite remover alunos ou limpar a lista.</p>
+    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">DOM</span>
+    <p class="mt"><a href="https://github.com/Alexandretg07/projetos-hub/tree/main/02-javascript/aula03" target="_blank" rel="noopener">Ver no GitHub</a></p>
+  </article>
+  <article class="projeto" data-categoria="JavaScript">
+    <span class="categoria">JavaScript</span>
+    <h3>Classificador de resultados</h3>
+    <p>Usa funções, condicionais e laços para validar notas e classificar resultados no console.</p>
+    <span class="tag">JavaScript</span><span class="tag">Console</span>
+    <p class="mt"><a href="https://github.com/Alexandretg07/projetos-hub/tree/main/02-javascript/aula02" target="_blank" rel="noopener">Ver no GitHub</a></p>
+  </article>
+  <article class="projeto" data-categoria="JavaScript">
+    <span class="categoria">JavaScript</span>
+    <h3>Calculadora simples</h3>
+    <p>Lê números com prompt e mostra no console as operações aritméticas.</p>
+    <span class="tag">JavaScript</span><span class="tag">Console</span>
+    <p class="mt"><a href="https://github.com/Alexandretg07/projetos-hub/tree/main/02-javascript/aula01" target="_blank" rel="noopener">Ver no GitHub</a></p>
+  </article>
+  <article class="projeto" data-categoria="IHC">
+    <span class="categoria">IHC</span>
+    <h3>Atividade de IHC: Spotify</h3>
+    <p>Análise de usabilidade, acessibilidade e responsividade do Spotify, com um ponto positivo e um negativo.</p>
+    <span class="tag">Markdown</span><span class="tag">HTML</span>
+    <p class="mt"><a href="https://github.com/Alexandretg07/projetos-hub/tree/main/03-ihc/atividade-spotify" target="_blank" rel="noopener">Ver no GitHub</a></p>
+  </article>
+</div>
+<p id="vazio" hidden>Nenhum projeto encontrado. Mude a busca ou clique em Limpar filtros.</p>
+
+<script>
+  const normalizar = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim()
+
+  const busca = document.getElementById('busca')
+  const categoria = document.getElementById('categoria')
+  const limpar = document.getElementById('limpar')
+  const contagem = document.getElementById('contagem')
+  const vazio = document.getElementById('vazio')
+  const cards = document.querySelectorAll('.projeto')
+
+  function atualizarProjetos() {
+    const termo = normalizar(busca.value)
+    const escolhida = normalizar(categoria.value)
+    let total = 0
+
+    cards.forEach(card => {
+      const corresponde = normalizar(card.textContent).includes(termo)
+      const categoriaCorreta = escolhida === 'todas' || normalizar(card.dataset.categoria) === escolhida
+      card.hidden = !(corresponde && categoriaCorreta)
+      if (!card.hidden) total++
+    })
+
+    contagem.textContent = total === 0 ? 'Nenhum projeto' : total + (total === 1 ? ' projeto' : ' projetos')
+    vazio.hidden = total !== 0
+  }
+
+  busca.addEventListener('input', atualizarProjetos)
+  categoria.addEventListener('change', atualizarProjetos)
+  limpar.addEventListener('click', () => {
+    busca.value = ''
+    categoria.value = 'Todas'
+    atualizarProjetos()
+  })
+</script>
+</body>
+</html>
